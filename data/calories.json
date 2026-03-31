@@ -1,0 +1,11 @@
+{
+  "apple": { "type": "unit", "calories": 95 },
+  "banana": { "type": "unit", "calories": 89 },
+  "egg": { "type": "unit", "calories": 78 },
+  "almond": { "type": "unit", "calories": 7 },
+
+  "chicken": { "type": "weight", "calories": 239 },
+  "rice": { "type": "weight", "calories": 130 },
+  "paneer": { "type": "weight", "calories": 265 },
+  "dal": { "type": "weight", "calories": 116 }
+}
